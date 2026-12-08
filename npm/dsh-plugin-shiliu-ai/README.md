@@ -4,16 +4,16 @@
 
 ## 兼容环境
 
-- DeepSeek Harness **0.2.2-rc.1**。本版本精确声明已验证的宿主版本，其他版本不承诺兼容。
+- 插件 0.1.1 声明支持 DeepSeek Harness **0.2.2-rc.1 至 0.2.2 正式版**，包含此范围内后续的 0.2.2 候选版。
 - Node.js **24.9.0 或更新版本**，以及 DSH 插件管理所需的 pnpm。
 - 此 bundle 使用用户自己的 API Key；不会改变其他客户端已有的 OAuth 连接。若已经通过 DSH 自带 MCP 配置连接石榴 AI，无需重复安装本包。
 
 ## 安装
 
-在 DSH 插件管理界面添加 npm 包 `@bigbrain-work/dsh-plugin-shiliu-ai@0.1.0`，或运行：
+插件 0.1.1 发布到 npm 后，在 DSH 插件管理界面添加 `@bigbrain-work/dsh-plugin-shiliu-ai@0.1.1`，或运行：
 
 ```text
-dsh plugin --profile web add @bigbrain-work/dsh-plugin-shiliu-ai@0.1.0
+dsh plugin --profile web add @bigbrain-work/dsh-plugin-shiliu-ai@0.1.1
 ```
 
 这里以 `web` profile 为例；若使用其他 profile，请替换为其实际名称。安装完成后重新启动对应 profile。
@@ -48,7 +48,7 @@ macOS / Linux 可使用系统的安全凭据管理方式向 DSH 启动进程注�
 
 在调用轨迹中检查 `mcp__shiliu_ai__get_account_balance`。预期返回成功、当前账户余额以及 `charged=false`、`consumed_credits=0`。DSH 自身使用的模型可能另行计费。
 
-本包已验证真实 DSH 工具注册、免费余额调用及卸载。该验证不代表所有模型的自然语言工具选择或所有收费工具均已逐项验收。
+插件 0.1.0 已在 DSH 0.2.2-rc.1 上验证工具注册、免费余额调用及卸载。
 
 ## 卸载
 

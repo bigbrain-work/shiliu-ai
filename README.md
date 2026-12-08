@@ -43,7 +43,7 @@ MCP 成功后绝不获取 API Key。仅确认客户端接入失败时，另行�
 现有 npm 包保留标准 stdio MCP 服务，可作为 DSH 内置 MCP 客户端的连接目标；默认 OAuth 接入流程的简化没有移除这项能力。
 Windows 固定 helper 已提供 DSH / WorkBuddy 配置适配：指定经核实的 ConfigPath 后，保留其他连接并按各客户端字段创建或修正石榴条目；OAuth 不可用时可接网页确认后的个人地址交接。用法见 [配置适配](docs/client-config-adapters-20261105.md)，历史评估见 [DSH 接入评估](docs/dsh-integration.md)。
 
-独立插件包 `@bigbrain-work/dsh-plugin-shiliu-ai` 的源码及固定版本安装、API Key 配置、免费验证和卸载步骤见 [DSH 插件说明](npm/dsh-plugin-shiliu-ai/README.md)。本包仅声明已验证的 DSH 0.2.2-rc.1 兼容范围，公开发布状态以 npm 注册表为准。它不替换现有 CLI，也不自动更改其他客户端的 OAuth 配置。
+独立插件包 `@bigbrain-work/dsh-plugin-shiliu-ai` 的源码及固定版本安装、API Key 配置、免费验证和卸载步骤见 [DSH 插件说明](npm/dsh-plugin-shiliu-ai/README.md)。插件 0.1.1 声明支持 DSH 0.2.2-rc.1 至 0.2.2 正式版，公开发布状态以 npm 注册表为准。它不替换现有 CLI，也不自动更改其他客户端的 OAuth 配置。
 
 ## 安全原则
 
