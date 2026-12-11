@@ -42,7 +42,3 @@ Never reuse a cursor across authors, platforms, filters, or accounts.
 2. Select the narrowest live generation or editing tool.
 3. Explain that the operation can consume points before submitting it.
 4. Track the returned task ID until completion.
-
-## Feishu sync tasks
-
-Distinguish creating a task, updating its schedule or authorization, running it now, reading logs, disabling it, transferring ownership, and deleting it. Destructive or ownership-changing actions require explicit user intent.
