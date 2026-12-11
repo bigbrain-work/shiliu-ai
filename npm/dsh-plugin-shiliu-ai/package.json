@@ -1,14 +1,14 @@
 {
   "name": "@bigbrain-work/dsh-plugin-shiliu-ai",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "石榴 AI · Shiliu AI remote MCP connector for DeepSeek Harness",
   "type": "module",
   "main": "index.mjs",
   "files": ["index.mjs", "cordis.patch.yml"],
-  "engines": { "node": ">=24.9.0", "dsh": "0.2.2-rc.1" },
+  "engines": { "node": ">=24.9.0", "dsh": ">=0.2.2-rc.1 <=0.2.2" },
   "dsh": { "bundle": { "patch": "./cordis.patch.yml" } },
-  "peerDependencies": { "@deepseek-ai/dsh-mcp-client": "0.2.2-rc.1" },
-  "devDependencies": { "@deepseek-ai/dsh-mcp-client": "0.2.2-rc.1" },
+  "peerDependencies": { "@deepseek-ai/dsh-mcp-client": ">=0.2.2-rc.1 <=0.2.2" },
+  "devDependencies": { "@deepseek-ai/dsh-mcp-client": "0.2.2-rc.5" },
   "homepage": "https://www.bigbrain.work/shiliuai/",
   "repository": {
     "type": "git",
