@@ -1,4 +1,4 @@
 interface:
   display_name: "石榴 AI MCP"
-  short_description: "连接石榴 AI MCP，调用联网搜索、短视频数据与媒体工具"
+  short_description: "石榴 AI 联网搜索、短视频数据、媒体生成、官网帮助与能量点购买"
   default_prompt: "使用 $shiliu-ai-mcp 完成当前任务，先读取实时工具列表；联网搜索时按需读取搜索说明。"
