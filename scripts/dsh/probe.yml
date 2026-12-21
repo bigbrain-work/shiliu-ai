@@ -1,0 +1,3 @@
+- insert:
+    - id: shiliu-balance-check
+      name: ./probe.mjs

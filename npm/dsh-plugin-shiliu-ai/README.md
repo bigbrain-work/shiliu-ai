@@ -4,16 +4,16 @@
 
 ## 兼容环境
 
-- 插件 0.1.1 声明支持 DeepSeek Harness **0.2.2-rc.1 至 0.2.2 正式版**，包含此范围内后续的 0.2.2 候选版。
-- Node.js **24.9.0 或更新版本**，以及 DSH 插件管理所需的 pnpm。
+- 插件 0.1.2 起声明支持 DeepSeek Harness **0.2.2-rc.1 及后续 0.x**，包括 Alpha 和 RC。1.0 预发布版及以上暂不在范围内。实际测试结果见 [DSH 兼容性检查](https://github.com/bigbrain-work/shiliu-ai/actions/workflows/dsh-compat.yml)。
+- 需要 pnpm 和满足所用 DSH 要求的 Node.js。插件最低要求为 24.9.0，DSH 0.3.0-rc.4 要求 `^24.22.3 || >=26.13.1`。
 - 此 bundle 使用用户自己的 API Key；不会改变其他客户端已有的 OAuth 连接。若已经通过 DSH 自带 MCP 配置连接石榴 AI，无需重复安装本包。
 
 ## 安装
 
-插件 0.1.1 发布到 npm 后，在 DSH 插件管理界面添加 `@bigbrain-work/dsh-plugin-shiliu-ai@0.1.1`，或运行：
+在 DSH 插件管理界面添加或更新 `@bigbrain-work/dsh-plugin-shiliu-ai@latest`，或运行以下命令安装或升级。若旧版因兼容范围被拒绝，请在对应 profile 中升级插件。
 
 ```text
-dsh plugin --profile web add @bigbrain-work/dsh-plugin-shiliu-ai@0.1.1
+dsh plugin --profile web add @bigbrain-work/dsh-plugin-shiliu-ai@latest
 ```
 
 这里以 `web` profile 为例；若使用其他 profile，请替换为其实际名称。安装完成后重新启动对应 profile。
